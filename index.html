@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RWD 五區塊網頁</title>
+
+    <style>
+        /* 全域設定 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Section 共用設定 */
+        section {
+            width: 100%;
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 編號文字 */
+        section h1 {
+            font-size: clamp(60px, 10vw, 120px);
+            color: white;
+            font-weight: bold;
+        }
+
+        /* 五個區塊的背景顏色 */
+        .section-1 {
+            background-color: #264653;
+        }
+
+        .section-2 {
+            background-color: #2A9D8F;
+        }
+
+        .section-3 {
+            background-color: #E9C46A;
+        }
+
+        .section-4 {
+            background-color: #F4A261;
+        }
+
+        .section-5 {
+            background-color: #E76F51;
+        }
+
+        /* RWD：平板 */
+        @media (max-width: 1024px) {
+            section {
+                min-height: 280px;
+            }
+        }
+
+        /* RWD：手機 */
+        @media (max-width: 767px) {
+            section {
+                min-height: 220px;
+            }
+
+            section h1 {
+                font-size: 64px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="section-1">
+        <h1>1</h1>
+    </section>
+
+    <section class="section-2">
+        <h1>2</h1>
+    </section>
+
+    <section class="section-3">
+        <h1>3</h1>
+    </section>
+
+    <section class="section-4">
+        <h1>4</h1>
+    </section>
+
+    <section class="section-5">
+        <h1>5</h1>
+    </section>
+
+</body>
+</html>
